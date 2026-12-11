@@ -1,0 +1,9 @@
+{
+  "id": "cd6978dd-128d-4fd6-8924-54cf40092f81",
+  "nom": "Maintenance d'ordinateur",
+  "prix": 600000,
+  "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
+  "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
+  "image": "uploads/products/j11.jpeg",
+  "disponible": true
+}

@@ -1,38 +1,38 @@
 [
   {
-    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79de",
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e4",
     "nom": "Coffret de disque dur",
     "prix": 65000,
-    "categorie": "71aa9da9-7d9d-4c54-9087-4a23507e79de",
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Un coffret de disque super important pour protéger vos données",
-    "image": "static/images/j1.jpeg",
+    "image": "uploads/products/j1.jpeg",
     "disponible": true
   },
   {
-    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79df",
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f4",
     "nom": "Formation en Windows",
     "prix": 65000,
-    "categorie": "a7910144-bb88-43db-a1b1-86336d3e2abf",
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une silhouette intemporelle et confortable, facile à porter au quotidien. Une pièce polyvalente pour compléter vos tenues.",
-    "image": "static/images/j2.jpeg",
+    "image": "uploads/products/j2.jpeg",
     "disponible": true
   },
   {
-    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79dg",
+    "id": "cd6978dd-128d-4fd6-8924-54cf40092f81",
     "nom": "Maintenance d'ordinateur",
     "prix": 600000,
-    "categorie": "71aa9da9-7d9d-4c54-9087-4a23507e79dm",
+    "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
     "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
-    "image": "static/images/j11.jpeg",
+    "image": "uploads/products/j11.jpeg",
     "disponible": true
   },
    {
-    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79dh",
+    "id": "86eed068-6b20-4426-b2df-afdd2a0c330e",
     "nom": "PERE RICHE PERE PAUVRE",
     "prix": 50000,
-    "categorie": "b221e711-4c73-4c9f-b1d6-7d7e83c0010l",
+    "categorie": "8a1eef49-4cdb-4c8e-83b6-608bf8a01b4a",
     "description": "Le livre te permet de comprendre l'esprit entrepreneurial et de développer les compétences nécessaires pour réussir dans le monde des affaires. Il offre des conseils pratiques, des stratégies et des exemples inspirants pour t'aider à atteindre tes objectifs professionnels.",
-    "image": "static/images/l1.png",
+    "image": "uploads/products/l1.png",
     "disponible": true
   }
 ]

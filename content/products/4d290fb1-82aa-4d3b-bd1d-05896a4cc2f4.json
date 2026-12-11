@@ -1,0 +1,9 @@
+{
+  "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f4",
+  "nom": "Formation en Windows",
+  "prix": 65000,
+  "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+  "description": "Une silhouette intemporelle et confortable, facile à porter au quotidien. Une pièce polyvalente pour compléter vos tenues.",
+  "image": "uploads/products/j2.jpeg",
+  "disponible": true
+}

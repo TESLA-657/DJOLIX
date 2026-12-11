@@ -1,0 +1,9 @@
+{
+  "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e4",
+  "nom": "Coffret de disque dur",
+  "prix": 65000,
+  "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+  "description": "Un coffret de disque super important pour protéger vos données",
+  "image": "uploads/products/j1.jpeg",
+  "disponible": true
+}
