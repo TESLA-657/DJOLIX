@@ -1,0 +1,68 @@
+name: Build and deploy JEEF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".pages.yml"
+      - "content/**"
+      - "uploads/**"
+      - "index.html"
+      - "js/**"
+      - "static/**"
+      - "scripts/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v6
+
+      - name: Préparer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Copier le site statique
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp -R js static _site/
+          cp -R uploads _site/uploads
+
+      - name: Générer les catalogues JSON
+        run: node scripts/build-catalog.mjs _site/data
+
+      - name: Préparer l’artefact GitHub Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Publier sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

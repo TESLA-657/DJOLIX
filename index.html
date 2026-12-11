@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <meta name="description" content="Découvrez la sélection JEEF : des pièces choisies avec soin, à commander facilement sur WhatsApp.">
+  <title>La boutique, simplement</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="static/css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="JEEF, accueil">
+      <span class="brand-mark">
+        <span class="brand-fallback" aria-hidden="true"></span>
+        <img class="brand-logo" src="static/images/logo/logotranspa.png" alt="Logo JEEF" hidden>
+      </span>
+      <!-- <span class="brand-name">JEEF<span class="brand-dot">.</span></span> -->
+    </a>
+    <nav class="main-nav" id="main-navigation" aria-label="Navigation principale">
+      <a href="#catalogue" style="color: black;">La sélection</a>
+      <a href="#histoire" style="color: black;">La boutique</a>
+    </nav>
+    <div class="header-actions">
+      <button class="menu-button" id="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="main-navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <button class="cart-button" id="cart-jump" type="button" aria-label="Voir mon panier">
+        <svg style="color: rgb(8, 8, 8);" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+        <span style="color: rgb(19, 18, 18);">Panier</span><span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> INFORMATIQUE, MARKETING ET SOLUTIONS</p>
+        <h1>La technologie<br>à portée de <em>main.</em></h1>
+        <p class="hero-text">Découvrez une sélection d’appareils électroniques, de livres utiles et de formations conçues pour vous accompagner au quotidien.</p>
+        <a class="button button-dark" href="#catalogue">Explorer le catalogue <span aria-hidden="true">↗</span></a>
+        <div class="hero-categories" aria-label="Catégories principales">
+          <span>Électronique</span>
+          <span>Livres</span>
+          <span>Formations</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Sélection électronique, livres et formations">
+        <div class="hero-image hero-image-main"></div>
+        <div class="hero-image hero-image-small"></div>
+        <div class="hero-sticker"><span>NOUVELLE</span><strong>SÉLECTION</strong><span>TECH</span></div>
+        <div class="hero-caption"><span>01 — INNOVATION</span><span>Choisi pour vous.</span></div>
+      </div>
+    </section>
+
+    <section class="catalogue section-wrap" id="catalogue">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> LE CATALOGUE</p>
+          <h2>À découvrir <em>maintenant</em></h2>
+        </div>
+        <p class="section-intro">Prenez le temps de trouver votre prochain coup de cœur.</p>
+      </div>
+
+      <div class="catalogue-tools">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="product-search" type="search" placeholder="Rechercher un produit..." aria-label="Rechercher par nom, catégorie ou description">
+          <kbd>⌕</kbd>
+        </div>
+        <div class="category-list" id="category-list" aria-label="Filtrer par catégorie"></div>
+      </div>
+
+      <div class="catalogue-status">
+        <p id="results-count" aria-live="polite">Chargement du catalogue…</p>
+        <label class="sort-control" for="sort-select">Trier par
+          <select id="sort-select">
+            <option value="featured">Notre sélection</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix décroissant</option>
+            <option value="name">Nom</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span>⌕</span>
+        <h3>Aucun produit trouvé</h3>
+        <p>Essayez un autre mot-clé ou choisissez une autre catégorie.</p>
+        <button class="text-button" id="clear-filters" type="button">Effacer les filtres</button>
+      </div>
+    </section>
+
+    <section class="story-section" id="histoire">
+      <div class="story-mark"></div>
+      <div class="story-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> UN MOT DE LA BOUTIQUE</p>
+        <h2>Le plaisir des choses<br><em>bien choisies.</em></h2>
+      </div>
+      <p class="story-text">C’est une boutique indépendante et une sélection qui évolue au fil des découvertes. Une question sur un article ? Écrivez-nous, nous serons ravis de vous répondre.</p>
+      <a class="story-link" href="#contact">Parlons-en <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="cart-section section-wrap" id="panier" hidden>
+      <div class="section-heading cart-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> VOTRE SÉLECTION</p>
+          <h2>Mon <em>panier</em></h2>
+        </div>
+        <button class="text-button" id="clear-cart" type="button">Vider le panier</button>
+      </div>
+      <div class="cart-layout">
+        <div class="cart-items" id="cart-items"></div>
+        <aside class="cart-summary">
+          <p class="summary-label">Récapitulatif</p>
+          <div class="summary-row"><span>Articles</span><span id="cart-subtotal">0 GNF</span></div>
+          <div class="summary-row"><span>Livraison</span><span>À confirmer</span></div>
+          <div class="summary-total"><span>Total estimé</span><strong id="cart-total">0 GNF</strong></div>
+          <button class="button button-dark button-wide" id="checkout-cart" type="button">Commander sur WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="summary-note">La disponibilité et les modalités de livraison seront confirmées par le vendeur.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#accueil" aria-label="JEEF, accueil">
+         <!-- <span class="brand-name">JEEF<span class="brand-dot">.</span></span> -->
+        </a>
+        <p>De belles trouvailles,<br>choisies pour vous.</p>
+      </div>
+      <div class="footer-column" id="footer-about">
+        <h3>La boutique</h3>
+        <p>Une boutique indépendante avec une sélection soigneusement choisie.</p>
+        <a href="#histoire">En savoir plus <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-column">
+        <h3>Nous contacter</h3>
+        <p>Une question ou une commande ? Écrivez-nous directement.</p>
+        <a id="footer-whatsapp" href="https://wa.me/224611476352?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20renseignements%20sur%20votre%20boutique." target="_blank" rel="noopener noreferrer">Nous écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="back-top" href="#accueil" aria-label="Retour en haut">↑</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year">2026</span> JEEF — Tous droits réservés.</span>
+      <span>Fait avec soin <span class="footer-heart">♥</span></span>
+    </div>
+  </footer>
+
+  <dialog class="product-dialog" id="product-dialog" aria-label="Détails du produit">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Fermer">×</button>
+    <div id="product-detail"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

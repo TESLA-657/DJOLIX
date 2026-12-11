@@ -1,0 +1,22 @@
+[
+  {
+    "id": "71aa9da9-7d9d-4c54-9087-4a23507e79de",
+    "nom": "Electroniques",
+    "slug": "electroniques"
+  },
+  {
+    "id": "a7910144-bb88-43db-a1b1-86336d3e2abf",
+    "nom": "Formations",
+    "slug": "formations"
+  },
+  {
+    "id": "b221e711-4c73-4c9f-b1d6-7d7e83c0010l",
+    "nom": "Livres",
+    "slug": "livres"
+  },
+  {
+    "id": "71aa9da9-7d9d-4c54-9087-4a23507e79dm",
+    "nom": "Maintance",
+    "slug": "maintenance"
+  }
+]

@@ -1,0 +1,89 @@
+media:
+  input: uploads/products
+  output: /uploads/products
+  extensions: [jpg, jpeg, png, webp]
+  maxsize: 2MB
+  rename: safe
+
+content:
+  - name: categories
+    label: Catégories
+    type: collection
+    path: content/categories
+    format: json
+    filename: "{id}.json"
+    subfolders: false
+    view:
+      fields: [nom, slug]
+      primary: nom
+    fields:
+      - name: id
+        label: Identifiant
+        type: uuid
+        required: true
+        options:
+          generate: false
+      - name: nom
+        label: Nom de la catégorie
+        type: string
+        required: true
+      - name: slug
+        label: Identifiant URL
+        type: string
+        required: true
+        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        description: Lettres minuscules, chiffres et tirets uniquement.
+
+  - name: products
+    label: Produits
+    type: collection
+    path: content/products
+    format: json
+    filename: "{id}.json"
+    subfolders: false
+    view:
+      fields: [nom, prix, categorie, disponible]
+      primary: nom
+    fields:
+      - name: id
+        label: Identifiant
+        type: uuid
+        required: true
+        options:
+          generate: false
+      - name: nom
+        label: Nom du produit
+        type: string
+        required: true
+      - name: prix
+        label: Prix en GNF
+        type: number
+        required: true
+        options:
+          min: 0
+      - name: categorie
+        label: Catégorie
+        type: reference
+        required: true
+        options:
+          collection: categories
+          value: "{fields.id}"
+          label: "{fields.nom}"
+          search: nom,slug
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: image
+        label: Photo du produit
+        type: image
+        required: true
+        options:
+          extensions: [jpg, jpeg, png, webp]
+      - name: disponible
+        label: Disponible à la vente
+        type: boolean
+        default: true
+
+settings:
+  config: false

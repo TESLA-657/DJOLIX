@@ -1,0 +1,9 @@
+{
+  "id": "81bb9da9-7d9d-4c54-9087-4a23507e79df",
+  "nom": "Chemise Nature",
+  "prix": 39000,
+  "categorie": "71aa9da9-7d9d-4c54-9087-4a23507e79df",
+  "description": "Une chemise aux lignes épurées et à la coupe décontractée, idéale seule ou superposée. Une pièce facile à associer.",
+  "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=800&q=85",
+  "disponible": true
+}

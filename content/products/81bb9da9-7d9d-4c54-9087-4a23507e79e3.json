@@ -1,0 +1,9 @@
+{
+  "id": "81bb9da9-7d9d-4c54-9087-4a23507e79e3",
+  "nom": "T-shirt essentiel",
+  "prix": 22000,
+  "categorie": "71aa9da9-7d9d-4c54-9087-4a23507e79df",
+  "description": "Un basique confortable aux lignes simples, à porter seul ou avec vos pièces préférées. Une valeur sûre du vestiaire.",
+  "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85",
+  "disponible": true
+}

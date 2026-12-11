@@ -1,0 +1,38 @@
+[
+  {
+    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79de",
+    "nom": "Coffret de disque dur",
+    "prix": 65000,
+    "categorie": "71aa9da9-7d9d-4c54-9087-4a23507e79de",
+    "description": "Un coffret de disque super important pour protéger vos données",
+    "image": "static/images/j1.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79df",
+    "nom": "Formation en Windows",
+    "prix": 65000,
+    "categorie": "a7910144-bb88-43db-a1b1-86336d3e2abf",
+    "description": "Une silhouette intemporelle et confortable, facile à porter au quotidien. Une pièce polyvalente pour compléter vos tenues.",
+    "image": "static/images/j2.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79dg",
+    "nom": "Maintenance d'ordinateur",
+    "prix": 600000,
+    "categorie": "71aa9da9-7d9d-4c54-9087-4a23507e79dm",
+    "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
+    "image": "static/images/j11.jpeg",
+    "disponible": true
+  },
+   {
+    "id": "81bb9da9-7d9d-4c54-9087-4a23507e79dh",
+    "nom": "PERE RICHE PERE PAUVRE",
+    "prix": 50000,
+    "categorie": "b221e711-4c73-4c9f-b1d6-7d7e83c0010l",
+    "description": "Le livre te permet de comprendre l'esprit entrepreneurial et de développer les compétences nécessaires pour réussir dans le monde des affaires. Il offre des conseils pratiques, des stratégies et des exemples inspirants pour t'aider à atteindre tes objectifs professionnels.",
+    "image": "static/images/l1.png",
+    "disponible": true
+  }
+]
