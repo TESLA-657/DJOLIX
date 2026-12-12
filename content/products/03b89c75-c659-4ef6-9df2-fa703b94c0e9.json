@@ -1,0 +1,9 @@
+{
+  "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e9",
+  "nom": "Clavier sans Fil",
+  "prix": 230000,
+  "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+  "description": "Une clavier sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le bluetooth",
+  "image": "uploads/products/j19.jpeg",
+  "disponible": true
+}

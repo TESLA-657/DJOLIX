@@ -1,0 +1,9 @@
+{
+  "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e5",
+  "nom": "Coffret de disque dur type NVME",
+  "prix": 350000,
+  "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+  "description": "Un coffret de disque super important pour protéger vos données et les envoyer avec vous n'importe où vous souhaitez",
+  "image": "uploads/products/j3.jpeg",
+  "disponible": true
+}

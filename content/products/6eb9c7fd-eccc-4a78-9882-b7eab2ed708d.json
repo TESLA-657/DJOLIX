@@ -1,0 +1,9 @@
+{
+  "id": "6eb9c7fd-eccc-4a78-9882-b7eab2ed708d",
+  "nom": "Coffret de disque dur type NVME",
+  "prix": 350000,
+  "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+  "description": "Pour les Disques durs Externes NVME",
+  "image": "uploads/products/j21.jpeg",
+  "disponible": true
+}

@@ -1,5 +1,15 @@
 [
   {
+    "id": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
+    "nom": "Maintenance",
+    "slug": "maintenance"
+  },
+  {
+    "id": "8a1eef49-4cdb-4c8e-83b6-608bf8a01b4a",
+    "nom": "Livres",
+    "slug": "livres"
+  },
+  {
     "id": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "nom": "Electroniques",
     "slug": "electroniques"
@@ -8,15 +18,5 @@
     "id": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "nom": "Formations",
     "slug": "formations"
-  },
-  {
-    "id": "8a1eef49-4cdb-4c8e-83b6-608bf8a01b4a",
-    "nom": "Livres",
-    "slug": "livres"
-  },
-  {
-    "id": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
-    "nom": "Maintenance",
-    "slug": "maintenance"
   }
 ]

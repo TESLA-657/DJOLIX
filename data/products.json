@@ -17,7 +17,7 @@
     "image": "uploads/products/j2.jpeg",
     "disponible": true
   },
-   {
+  {
     "id": "86eed068-6b20-4426-b2df-afdd2a0c330e",
     "nom": "PERE RICHE PERE PAUVRE",
     "prix": 50000,
@@ -32,7 +32,7 @@
     "prix": 350000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Un coffret de disque super important pour protéger vos données et les envoyer avec vous n'importe où vous souhaitez",
-    "image": "static/images/j3.jpeg",
+    "image": "uploads/products/j3.jpeg",
     "disponible": true
   },
   {
@@ -41,7 +41,7 @@
     "prix": 500000,
     "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une Formation très importante qui va vous donner une expérience fondamentale sur La manipulation des Photos et faire des designs extra Ordinaires",
-    "image": "static/images/j4.jpeg",
+    "image": "uploads/products/j4.jpeg",
     "disponible": true
   },
   {
@@ -50,7 +50,7 @@
     "prix": 200000,
     "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une Formation très importante qui va vous donner une expérience fondamentale sur l'utilisation de l'intelligence Artificielle dans notre Quotidien",
-    "image": "static/images/j5.jpeg",
+    "image": "uploads/products/j5.jpeg",
     "disponible": true
   },
   {
@@ -59,7 +59,7 @@
     "prix": 250000,
     "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface de Windows",
-    "image": "static/images/j6.jpeg",
+    "image": "uploads/products/j6.jpeg",
     "disponible": true
   },
   {
@@ -68,7 +68,7 @@
     "prix": 400000,
     "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
     "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
-    "image": "static/images/j7.jpeg",
+    "image": "uploads/products/j7.jpeg",
     "disponible": true
   },
   {
@@ -77,7 +77,7 @@
     "prix": 250000,
     "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface de Excel",
-    "image": "static/images/j8.jpeg",
+    "image": "uploads/products/j8.jpeg",
     "disponible": true
   },
   {
@@ -86,16 +86,16 @@
     "prix": 350000,
     "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface d'Access",
-    "image": "static/images/j9.jpeg",
+    "image": "uploads/products/j9.jpeg",
     "disponible": true
   },
   {
-    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f10",
+    "id": "360e160a-229c-4c4a-a9b5-3dd2225c6b41",
     "nom": "Formation en PowerPoint 2016",
     "prix": 300000,
     "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
     "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface de PowerPoint",
-    "image": "static/images/j10.jpeg",
+    "image": "uploads/products/j10.jpeg",
     "disponible": true
   },
   {
@@ -104,7 +104,7 @@
     "prix": 500000,
     "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
     "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
-    "image": "static/images/j11.jpeg",
+    "image": "uploads/products/j11.jpeg",
     "disponible": true
   },
   {
@@ -113,7 +113,7 @@
     "prix": 500000,
     "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
     "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
-    "image": "static/images/j12.jpeg",
+    "image": "uploads/products/j12.jpeg",
     "disponible": true
   },
   {
@@ -122,7 +122,7 @@
     "prix": 150000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le Bluetooth",
-    "image": "static/images/j13.jpeg",
+    "image": "uploads/products/j13.jpeg",
     "disponible": true
   },
   {
@@ -131,7 +131,7 @@
     "prix": 500000,
     "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
     "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
-    "image": "static/images/j14.jpeg",
+    "image": "uploads/products/j14.jpeg",
     "disponible": true
   },
   {
@@ -140,7 +140,7 @@
     "prix": 250000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant la clé USB commme entrée",
-    "image": "static/images/j15.jpeg",
+    "image": "uploads/products/j15.jpeg",
     "disponible": true
   },
   {
@@ -149,7 +149,7 @@
     "prix": 200000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le bluetooth",
-    "image": "static/images/j16.jpeg",
+    "image": "uploads/products/j16.jpeg",
     "disponible": true
   },
   {
@@ -158,43 +158,43 @@
     "prix": 230000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Une clavier sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le bluetooth",
-    "image": "static/images/j19.jpeg",
+    "image": "uploads/products/j19.jpeg",
     "disponible": true
   },
   {
-    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e10",
+    "id": "58b2582f-2a7d-414a-b7a2-49eb3c590063",
     "nom": "Coffret de disque dur type SATA",
     "prix": 300000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Pour les Disques durs Externe SATA",
-    "image": "static/images/j20.jpeg",
+    "image": "uploads/products/j20.jpeg",
     "disponible": true
   },
   {
-    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e11",
+    "id": "6eb9c7fd-eccc-4a78-9882-b7eab2ed708d",
     "nom": "Coffret de disque dur type NVME",
     "prix": 350000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Pour les Disques durs Externes NVME",
-    "image": "static/images/j21.jpeg",
+    "image": "uploads/products/j21.jpeg",
     "disponible": true
   },
   {
-    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e12",
+    "id": "942f1607-2855-4bc5-aae3-88f4aa9b7fff",
     "nom": "Batterie d'Ordinateurs",
     "prix": 360000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Pour les Ordinateur type Dell",
-    "image": "static/images/j22.jpeg",
+    "image": "uploads/products/j22.jpeg",
     "disponible": true
   },
   {
-    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e12",
+    "id": "941ebafb-87ca-4070-ad48-cac4a7c77708",
     "nom": "Accessoires Informatiques Disponibles",
     "prix": 700000,
     "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
     "description": "Commandez tous les Accessoires Informatiques Chez nous !",
-    "image": "static/images/j23.jpeg",
+    "image": "uploads/products/j23.jpeg",
     "disponible": true
   }
 ]

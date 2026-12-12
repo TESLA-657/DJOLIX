@@ -1,0 +1,9 @@
+{
+  "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e6",
+  "nom": "Souris Sans Fil",
+  "prix": 150000,
+  "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+  "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le Bluetooth",
+  "image": "uploads/products/j13.jpeg",
+  "disponible": true
+}

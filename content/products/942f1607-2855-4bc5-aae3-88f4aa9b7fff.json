@@ -1,0 +1,9 @@
+{
+  "id": "942f1607-2855-4bc5-aae3-88f4aa9b7fff",
+  "nom": "Batterie d'Ordinateurs",
+  "prix": 360000,
+  "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+  "description": "Pour les Ordinateur type Dell",
+  "image": "uploads/products/j22.jpeg",
+  "disponible": true
+}
