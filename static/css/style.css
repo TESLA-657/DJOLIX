@@ -66,12 +66,12 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-categories span { padding: 8px 12px; border: 1px solid var(--line); background: rgba(255,254,250,.72); color: var(--green); font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .hero-art { height: 430px; position: relative; max-width: 555px; width: 100%; justify-self: end; }
 .hero-image { position: absolute; background-size: cover; background-position: center; }
-.hero-image-main { top: 0; right: 7%; width: 67%; height: 85%; background-image: linear-gradient(0deg,rgba(30,40,31,.12),rgba(30,40,31,.04)),url("../images/j11.jpeg"); }
-.hero-image-small { width: 40%; height: 42%; bottom: 0; left: 0; border: 9px solid var(--paper); background-image: url("../images/j9.jpeg"); }
+.hero-image-main { top: 0; right: 7%; width: 67%; height: 85%; background-image: linear-gradient(0deg,rgba(30,40,31,.12),rgba(30,40,31,.04)),url("../images/j23.jpeg"); }
+.hero-image-small { width: 40%; height: 42%; bottom: 0; left: 0; border: 9px solid var(--paper); background-image: url("../images/l1.png"); }
 .hero-sticker { position: absolute; right: 0; bottom: 5%; width: 103px; height: 103px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--green); color: white; text-align: center; font-size: 8px; letter-spacing: .13em; transform: rotate(9deg); }
 .hero-sticker strong { font-size: 10px; line-height: 1.45; letter-spacing: .1em; margin: 5px 0; }
 .hero-sticker span:last-child { color: #dfc79c; font-size: 13px; }
-.hero-caption { position: absolute; bottom: 5px; right: 24%; display: flex; flex-direction: column; gap: 4px; font-size: 9px; color：var(--muted); letter-spacing: .13em; }
+.hero-caption { position: absolute; bottom: 5px; right: 24%; display: flex; flex-direction: column; gap: 4px; font-size: 9px; color: var(--muted); letter-spacing: .13em; }
 .hero-caption span:last-child { font: italic 15px var(--serif); letter-spacing: 0; color: var(--ink); }
 
 .section-wrap { padding: 86px 10% 100px; }

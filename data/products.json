@@ -17,15 +17,6 @@
     "image": "uploads/products/j2.jpeg",
     "disponible": true
   },
-  {
-    "id": "cd6978dd-128d-4fd6-8924-54cf40092f81",
-    "nom": "Maintenance d'ordinateur",
-    "prix": 600000,
-    "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
-    "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
-    "image": "uploads/products/j11.jpeg",
-    "disponible": true
-  },
    {
     "id": "86eed068-6b20-4426-b2df-afdd2a0c330e",
     "nom": "PERE RICHE PERE PAUVRE",
@@ -33,6 +24,177 @@
     "categorie": "8a1eef49-4cdb-4c8e-83b6-608bf8a01b4a",
     "description": "Le livre te permet de comprendre l'esprit entrepreneurial et de développer les compétences nécessaires pour réussir dans le monde des affaires. Il offre des conseils pratiques, des stratégies et des exemples inspirants pour t'aider à atteindre tes objectifs professionnels.",
     "image": "uploads/products/l1.png",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e5",
+    "nom": "Coffret de disque dur type NVME",
+    "prix": 350000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Un coffret de disque super important pour protéger vos données et les envoyer avec vous n'importe où vous souhaitez",
+    "image": "static/images/j3.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f5",
+    "nom": "Formation en PhotoShop",
+    "prix": 500000,
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+    "description": "Une Formation très importante qui va vous donner une expérience fondamentale sur La manipulation des Photos et faire des designs extra Ordinaires",
+    "image": "static/images/j4.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f6",
+    "nom": "Formation en Intelligence Artificielle",
+    "prix": 200000,
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+    "description": "Une Formation très importante qui va vous donner une expérience fondamentale sur l'utilisation de l'intelligence Artificielle dans notre Quotidien",
+    "image": "static/images/j5.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f7",
+    "nom": "Formation en Windows 2016",
+    "prix": 250000,
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+    "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface de Windows",
+    "image": "static/images/j6.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "cd6978dd-128d-4fd6-8924-54cf40092f82",
+    "nom": "Maintenance d'ordinateur",
+    "prix": 400000,
+    "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
+    "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
+    "image": "static/images/j7.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f8",
+    "nom": "Formation en Excel 2016",
+    "prix": 250000,
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+    "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface de Excel",
+    "image": "static/images/j8.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f9",
+    "nom": "Formation en Access 2016",
+    "prix": 350000,
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+    "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface d'Access",
+    "image": "static/images/j9.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "4d290fb1-82aa-4d3b-bd1d-05896a4cc2f10",
+    "nom": "Formation en PowerPoint 2016",
+    "prix": 300000,
+    "categorie": "d27160a9-88e2-46a8-8c93-efce95d5c42f",
+    "description": "Une Formation très importante qui vous permettre de bien savoir utiliser le logiciel et l'interface de PowerPoint",
+    "image": "static/images/j10.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "cd6978dd-128d-4fd6-8924-54cf40092f83",
+    "nom": "Maintenance d'ordinateur Portables",
+    "prix": 500000,
+    "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
+    "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
+    "image": "static/images/j11.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "cd6978dd-128d-4fd6-8924-54cf40092f84",
+    "nom": "Maintenance d'ordinateur Portables",
+    "prix": 500000,
+    "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
+    "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
+    "image": "static/images/j12.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e6",
+    "nom": "Souris Sans Fil",
+    "prix": 150000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le Bluetooth",
+    "image": "static/images/j13.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "cd6978dd-128d-4fd6-8924-54cf40092f85",
+    "nom": "Maintenance d'ordinateur Portables",
+    "prix": 500000,
+    "categorie": "6bb2da6f-1b7c-455d-867a-da212e68c4b2",
+    "description": "Pour la maintance de vos Ordinateurs en mauvais état, nous vous proposons un service de qualité pour remettre votre ordinateur en état de marche.",
+    "image": "static/images/j14.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e7",
+    "nom": "Souris Sans Fil avec USB",
+    "prix": 250000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant la clé USB commme entrée",
+    "image": "static/images/j15.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e8",
+    "nom": "Souris Sans Fil Ultra Design",
+    "prix": 200000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Une souris sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le bluetooth",
+    "image": "static/images/j16.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e9",
+    "nom": "Clavier sans Fil",
+    "prix": 230000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Une clavier sans fil qui peut se connecter à tous les Ordinateurs Portables en utilisant le bluetooth",
+    "image": "static/images/j19.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e10",
+    "nom": "Coffret de disque dur type SATA",
+    "prix": 300000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Pour les Disques durs Externe SATA",
+    "image": "static/images/j20.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e11",
+    "nom": "Coffret de disque dur type NVME",
+    "prix": 350000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Pour les Disques durs Externes NVME",
+    "image": "static/images/j21.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e12",
+    "nom": "Batterie d'Ordinateurs",
+    "prix": 360000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Pour les Ordinateur type Dell",
+    "image": "static/images/j22.jpeg",
+    "disponible": true
+  },
+  {
+    "id": "03b89c75-c659-4ef6-9df2-fa703b94c0e12",
+    "nom": "Accessoires Informatiques Disponibles",
+    "prix": 700000,
+    "categorie": "9724c770-558b-4fd3-821a-9416b0d78c90",
+    "description": "Commandez tous les Accessoires Informatiques Chez nous !",
+    "image": "static/images/j23.jpeg",
     "disponible": true
   }
 ]
