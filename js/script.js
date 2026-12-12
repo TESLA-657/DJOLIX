@@ -1,6 +1,6 @@
 "use strict";
 
-const WHATSAPP_NUMBER = "224611476352"; // Indicatif international, chiffres uniquement (ex. 224XXXXXXXXX).
+const WHATSAPP_NUMBER = "224623622004"; // Indicatif international, chiffres uniquement (ex. 224XXXXXXXXX).
 const CART_KEY = "jeef-cart-v2";
 const SITE_BASE_URL = new URL("../", document.currentScript.src);
 
